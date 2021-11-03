@@ -1,3 +1,4 @@
+# The Hascal Documentation
 - [Build From Source]()
 - [Language Reference]()
 - [Standard Library Documentation]()
